@@ -1,0 +1,33 @@
+
+.button {
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.11;
+
+  background-color: var(--dark-blue);
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 15px;
+  border: 1px solid;
+  border-color: var(--dark-blue);
+  padding: 1rem 0.7rem;
+
+  transition: var(--transition);
+
+  &:hover {
+    background-color: var(--white);
+    color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+
+  &:disabled {
+    opacity: .5;
+    cursor: initial;
+    pointer-events: none;
+  }
+
+}

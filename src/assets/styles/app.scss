@@ -1,0 +1,26 @@
+@import 'reset-defaults';
+@import 'color-config';
+@import 'microclasses';
+
+
+:root {
+  --header-height: 85px;
+  --content-offset-top: 30px;
+  --content-height: calc(100dvh - var(--header-height) - var(--content-offset-top));
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  width: 100dvw;
+  min-height: 100dvh;
+  overflow: hidden;
+  background: var(--background-light);
+
+  font-family: Arial, sans-serif;
+}
